@@ -1,0 +1,44 @@
+:root {
+  --color-primary: #7fa1c3;
+  --color-danger: #c80036;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-grey: #5c5c5e;
+  --color-grey-light: #dcdcdc;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary);
+  opacity: 0.9;
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+  color: var(--color-white);
+}
+
+.btn-cancle {
+  background-color: var(--color-danger);
+  color: var(--color-white);
+}
+
+.rounded-sm {
+  border-radius: 4px;
+}
+
+.rounded-md {
+  box-shadow: rgba(0, 0, 0, 0.15) 0 2px 8px;
+}
+
+.logo-img {
+  max-width: 200px;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+}

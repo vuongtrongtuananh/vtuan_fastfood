@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ - Fast Food</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./src/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="fixed-navbar border-bottom py-2">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="logo">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/sco/b/bf/KFC_logo.svg"
+            alt="KFC Logo"
+            style="height: 50px"
+          />
+        </div>
+        <ul class="nav align-items-center">
+          <li class="nav-item">
+            <a href="./index.html" class="nav-link text-dark fw-bold px-3"
+              >THỰC ĐƠN</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link text-dark fw-bold px-3">KHUYẾN MÃI</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link text-dark fw-bold px-3">DỊCH VỤ TIỆC</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link text-dark fw-bold px-3"
+              >HỆ THỐNG NHÀ HÀNG</a
+            >
+          </li>
+          <li class="nav-item px-2">
+            <a href="#" class="nav-link text-dark position-relative">
+              <i class="fa-solid fa-basket-shopping fs-5"></i>
+              <span
+                id="cart-count"
+                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                >0</span
+              >
+            </a>
+          </li>
+          <li class="nav-item dropdown dropdown-hover profile ps-2">
+            <button
+              type="button"
+              id="profile-dropdown"
+              class="btn btn-outline-dark d-flex align-items-center gap-1"
+            >
+              <i class="fa-solid fa-user"></i>
+              <span id="user-name">Tài khoản</span>
+            </button>
+            <ul
+              id="user-menu"
+              class="dropdown-menu dropdown-menu-end shadow"
+              aria-labelledby="profile-dropdown"
+            >
+              <li>
+                <a class="dropdown-item py-2" href="./login.html">Đăng nhập</a>
+              </li>
+              <li>
+                <a class="dropdown-item py-2" href="./register.html">Đăng ký</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <div class="sub-black-bar py-2">
+      <div
+        class="container d-flex justify-content-center align-items-center gap-3 small"
+      >
+        <span>Đặt Ngay</span>
+        <span><i class="fa-solid fa-truck"></i> Giao Hàng</span>
+        <span>hoặc Mang đi</span>
+        <a
+          href="./shopping.html"
+          class="btn btn-danger btn-sm rounded-pill px-4 fw-bold text-white text-decoration-none"
+          >Bắt đầu đặt hàng</a
+        >
+      </div>
+    </div>
+    <div class="sticky-categories shadow-sm">
+      <div class="container category-scroll">
+        <a href="#uudai" class="category-link active">ƯU ĐÃI</a>
+        <a href="#monmoi" class="category-link">MÓN MỚI</a>
+        <a href="#combo1nguoi" class="category-link"> COMBO 1 NGƯỜI </a>
+        <a href="#combonhom" class="category-link"> COMBO NHÓM </a>
+        <a href="#garan" class="category-link"> GÀ RÁN - GÀ QUAY </a>
+        <a href="#burger" class="category-link"> BURGER - CƠM - MÌ Ý </a>
+        <a href="#thucannhe" class="category-link"> THỨC ĂN NHẸ </a>
+        <a href="#douong" class="category-link"> THỨC UỐNG & TRÁNG MIỆNG </a>
+      </div>
+    </div>
+    <main class="container my-4">
+      <section id="uudai">
+        <h3 class="fw-bold text-uppercase mb-4">ƯU ĐÃI</h3>
+        <div class="row g-4" id="uudai-list"></div>
+      </section>
+      <section id="monmoi" class="mt-5">
+        <h3 class="fw-bold text-uppercase mb-4">MÓN MỚI</h3>
+        <div class="row g-4" id="monmoi-list"></div>
+      </section>
+      <section id="combo1nguoi" class="mt-5">
+        <h3 class="fw-bold text-uppercase mb-4">COMBO 1 NGƯỜI</h3>
+        <div class="row g-4" id="combo1nguoi-list"></div>
+      </section>
+      <section id="combonhom" class="mt-5">
+        <h3 class="fw-bold text-uppercase mb-4">COMBO NHÓM</h3>
+        <div class="row g-4" id="combonhom-list"></div>
+      </section>
+      <section id="garan" class="mt-5">
+        <h3 class="fw-bold text-uppercase mb-4">GÀ RÁN - GÀ QUAY</h3>
+        <div class="row g-4" id="garan-list"></div>
+      </section>
+      <section id="burger" class="mt-5">
+        <h3 class="fw-bold text-uppercase mb-4">BURGER - CƠM - MÌ Ý</h3>
+        <div class="row g-4" id="burger-list"></div>
+      </section>
+      <section id="thucannhe" class="mt-5">
+        <h3 class="fw-bold text-uppercase mb-4">THỨC ĂN NHẸ</h3>
+        <div class="row g-4" id="thucannhe-list"></div>
+      </section>
+      <section id="douong" class="mt-5">
+        <h3 class="fw-bold text-uppercase mb-4">THỨC UỐNG & TRÁNG MIỆNG</h3>
+        <div class="row g-4" id="douong-list"></div>
+      </section>
+    </main>
+    <script type="module" src="/client/src/js/products.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./src/js/auth-state.js"></script>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col">
+            <h4>Danh Mục Món Ăn</h4>
+            <ul>
+              <li><a href="#">Ưu Đãi</a></li>
+              <li><a href="#">Món Mới</a></li>
+              <li><a href="#">Combo 1 Người</a></li>
+              <li><a href="#">Combo Nhóm</a></li>
+              <li><a href="#">Gà Rán - Gà Quay</a></li>
+              <li><a href="#">Burger - Cơm - Mì Ý</a></li>
+              <li><a href="#">Thức Ăn Nhẹ</a></li>
+              <li><a href="#">Thức Uống & Tráng Miệng</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Về Fast Food</h4>
+            <ul>
+              <li><a href="#">Câu Chuyện Của Chúng Tôi</a></li>
+              <li><a href="#">Tin Khuyến Mãi</a></li>
+              <li><a href="#">Tin tức </a></li>
+              <li><a href="#">Tuyển dụng</a></li>
+              <li><a href="#">Đặt tiệc Sinh nhật</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Liên hệ Fast Food</h4>
+            <ul>
+              <li><a href="#">Theo dõi đơn hàng</a></li>
+              <li><a href="#">Hệ Thống Nhà Hàng</a></li>
+              <li><a href="#">Liên hệ FAST FOOD</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Chính sách</h4>
+            <ul>
+              <li><a href="#">Chính sách hoạt động</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+          <div class="footer-col app-download">
+            <h4>Download App</h4>
+            <img
+              src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+              alt="App Store"
+              class="store-btn"
+            />
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+              alt="Google Play"
+              class="store-btn"
+            />
+          </div>
+        </div>
+        <div class="footer-middle">
+          <p>Copyright © 2026 Fast Food Việt Nam</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <hr />
+        <div class="footer-bottom">
+          <h2>CÔNG TY TNHH FAST FOOD VIỆT NAM</h2>
+          <p>Địa chỉ: Hà Nội, Việt Nam</p>
+          <p>Email: support@fastfood.vn</p>
+          <p>Hotline: 1900 xxxx</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

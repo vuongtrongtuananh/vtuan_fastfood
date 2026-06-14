@@ -1,0 +1,44 @@
+/* Nền đỏ Hero phủ đầy hình đồ ăn giống ảnh mẫu */
+    .order-hero-bg {
+      background: linear-gradient(rgba(186, 12, 47, 0.45), rgba(186, 12, 47, 0.45)), 
+                  url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200') no-repeat center center/cover;
+      min-height: 450px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    /* Khung hộp thoại trắng ở giữa */
+    .box-order-dialog {
+      background: #ffffff;
+      border-radius: 4px;
+      width: 100%;
+      max-width: 550px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    }
+    .box-order-dialog .nav-tabs .nav-link {
+      border: none;
+      border-radius: 0;
+      background-color: #cbcccd;
+      color: #333;
+      font-weight: bold;
+      padding: 12px 0;
+      text-align: center;
+    }
+    .box-order-dialog .nav-tabs .nav-link.active {
+      background-color: #ffffff;
+      color: #000;
+      border-bottom: 3px solid #ba0c2f;
+    }
+    .btn-red-action {
+      background-color: #e4002b;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 50px;
+      transition: background-color 0.2s;
+    }
+    .btn-red-action:hover {
+      background-color: #b30020;
+      color: white;
+    }

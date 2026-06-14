@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bắt Đầu Đặt Hàng - KFC</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <link rel="stylesheet" href="./src/css/shopping.css">
+</head>
+<body class="bg-light">
+
+  <div class="bg-white py-3 border-bottom shadow-sm">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="/client/trangchu.html" class="text-decoration-none text-dark fw-bold"><i class="fa-solid fa-arrow-left"></i> Quay lại</a>
+      <img src="https://upload.wikimedia.org/wikipedia/sco/b/bf/KFC_logo.svg" alt="KFC" style="height: 40px;">
+      <span class="small text-muted">English | <i class="fa-solid fa-user fs-5 text-dark"></i></span>
+    </div>
+  </div>
+
+  <div class="order-hero-bg">
+    <div class="container d-flex flex-column align-items-center">
+      <h2 class="text-white text-uppercase fw-bold mb-4 tracking-wide text-center">Bắt đầu đặt hàng!</h2>
+      
+      <div class="box-order-dialog">
+        <ul class="nav nav-tabs row g-0" id="orderTab" role="tablist">
+          <li class="nav-item col-6" role="presentation">
+            <button class="nav-link w-100 active text-uppercase" id="delivery-tab" data-bs-toggle="tab" data-bs-target="#delivery-content" type="button" role="tab">Giao Hàng Tận Nơi</button>
+          </li>
+          <li class="nav-item col-6" role="presentation">
+            <button class="nav-link w-100 text-uppercase" id="pickup-tab" data-bs-toggle="tab" data-bs-target="#pickup-content" type="button" role="tab">Đặt Đến Lấy</button>
+          </li>
+        </ul>
+        
+        <div class="tab-content p-4" id="orderTabContent">
+          <div class="tab-pane fade show active" id="delivery-content" role="tabpanel">
+            <button class="btn btn-red-action w-100 py-2.5 mb-3">Sử dụng vị trí hiện tại của tôi <i class="fa-solid fa-chevron-right ms-1 small"></i></button>
+            <div class="position-relative">
+              <input type="text" class="form-control py-2.5 shadow-sm" placeholder="Nhập địa chỉ của bạn hoặc nơi gần bạn">
+            </div>
+          </div>
+          
+          <div class="tab-pane fade" id="pickup-content" role="tabpanel">
+            <p class="small text-muted mb-2">Tìm nhà hàng KFC gần nhất để tới lấy món:</p>
+            <select class="form-select py-2.5 mb-3">
+              <option selected disabled>Chọn Tỉnh / Thành phố</option>
+              <option>Hà Nội</option>
+              <option>TP. Hồ Chí Minh</option>
+              <option>Đà Nẵng</option>
+            </select>
+            <button class="btn btn-dark w-100 py-2.5 rounded-pill fw-bold">Tìm Nhà Hàng Gần Nhất</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-4 fs-7 mt-auto">
+    <p class="m-0 text-muted">Copyright © 2026 Fast Food Corporation</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
